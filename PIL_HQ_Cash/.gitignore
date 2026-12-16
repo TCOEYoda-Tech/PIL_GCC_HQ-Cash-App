@@ -1,0 +1,32 @@
+node_modules/
+.env
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+blob-report/
+
+# Captured auth session — contains live session cookies, never commit
+testContexts/storageState.json
+
+# Screenshots produced by test runs (keep the folder, ignore generated files)
+screenshots/*
+!screenshots/.gitkeep
+
+# Generated Excel reports and raw JSON results (keep the folders, ignore generated files)
+execution-results/*.json
+execution-results/*.xlsx
+execution-results/Pass/*
+execution-results/Fail/*
+!execution-results/Pass/.gitkeep
+!execution-results/Fail/.gitkeep
+
+# Scheduler runtime output — full per-run archive, history ledger, log files.
+# scheduler-config.json, scheduler/*.js, and scheduler/taskScheduler/generated/*.xml
+# are NOT ignored — those are reviewable deliverables, not generated noise.
+execution-results/archive/
+execution-results/history/
+execution-results/logs/
+
+*.log

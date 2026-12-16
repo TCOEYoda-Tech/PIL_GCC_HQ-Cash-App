@@ -1,0 +1,25 @@
+node_modules/
+.env
+.claude/
+# Captured auth sessions and the Pre Declaration form token: never commit
+**/testContexts/*.json
+**/.predecl-form-url
+# Run output and client data
+**/test-results*/
+**/playwright-report/
+**/execution-results/
+**/scheduler-results/
+**/automation-reports/
+**/load-test-results/
+**/load-test-files/
+**/screenshots/*
+!**/screenshots/.gitkeep
+**/downloads/
+**/logs/
+**/seed-*/
+**/workflow-evidence-*/
+*.log
+*.xlsx
+*.xls
+*.csv
+*.zip

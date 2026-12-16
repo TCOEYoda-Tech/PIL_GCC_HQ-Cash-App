@@ -1,0 +1,40 @@
+{
+  "name": "pil_hq_cash",
+  "version": "1.0.0",
+  "description": "Playwright POM automation framework for the PIL GCC Touchless — AR Cash Application module",
+  "main": "index.js",
+  "scripts": {
+    "auth:login": "node utils/authSetup.js",
+    "owa:login": "node utils/owaAuthSetup.js",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:login": "playwright test tests/login.spec.js",
+    "test:dashboard": "playwright test tests/dashboard.spec.js",
+    "test:cashInflow": "playwright test tests/cashInflowTracker.spec.js",
+    "test:exceptions": "playwright test tests/exceptions.spec.js",
+    "test:gfs": "playwright test tests/gfsReceiptFile.spec.js",
+    "test:auditLog": "playwright test tests/auditLog.spec.js",
+    "test:settings": "playwright test tests/settings.spec.js",
+    "test:e2e": "playwright test tests/e2e",
+    "report": "playwright show-report",
+    "report:excel": "node generate-excel-report.js"
+  },
+  "keywords": [
+    "playwright",
+    "pom",
+    "ar-cash-application"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.13.0",
+    "@playwright/test": "^1.62.1",
+    "dotenv": "^16.6.1",
+    "exceljs": "^4.4.0",
+    "node-cron": "^4.6.0",
+    "nodemailer": "^9.0.5"
+  }
+}

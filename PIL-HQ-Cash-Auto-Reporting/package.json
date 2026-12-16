@@ -1,0 +1,17 @@
+{
+  "name": "playwright-auto-reporting",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reusable Playwright automation and daily reporting framework",
+  "scripts": {
+    "test": "playwright test",
+    "list": "playwright test --list",
+    "report": "node reporting/generate-report.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "exceljs": "^4.4.0",
+    "dotenv": "^16.0.0",
+    "xlsx": "^0.18.5"
+  }
+}

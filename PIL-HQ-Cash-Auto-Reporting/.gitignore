@@ -1,0 +1,28 @@
+node_modules/
+.env
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+blob-report/
+
+# Captured auth sessions — contain live session cookies, never commit
+testContexts/storageState.json
+testContexts/owaStorageState.json
+# Pre Declaration Form link (carries the form token) — read by spec 38
+.predecl-form-url
+
+# Screenshots produced by test runs
+screenshots/*
+!screenshots/.gitkeep
+
+# Scheduler runtime output — generated per run, not a reviewable deliverable
+scheduler-results/
+automation-reports/
+execution-results/
+load-test-files/
+last-run.json
+
+*.log
+.postdecl-sent.json
